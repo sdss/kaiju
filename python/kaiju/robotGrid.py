@@ -1011,7 +1011,7 @@ class RobotGrid(kaiju.cKaiju.RobotGrid):
                                  ('y', np.float64),
                                  ('z', np.float64),
                                  ('priority', np.int32),
-                                 ('fiberType', np.string_, 30)])
+                                 ('fiberType', np.bytes_, 30)])
 
         target_array = np.zeros(len(self.targetDict), dtype=target_dtype)
         i = 0

@@ -6,5 +6,5 @@ fitsio>=1.0.5
 sdss-coordio>=1.2.1
 psutil>=5.8.0
 seaborn
-simplification>=2.0.0
+simplification>=0.7.14
 astropy>=6.0.0

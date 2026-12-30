@@ -3,6 +3,8 @@
 Changelog
 =========
 
+* **Next release** Fix ``RobotGrid.target_array`` failing with NumPy 2. Relax the ``simplification`` requirement to ``>=0.7.14`` and build ``manylinux2014`` wheels to support older Linux systems such as CentOS 7. Remove ``sdss-coordio`` from the build requirements.
+
 * **1.4.2** Unpin ``simplification`` and ``Shapely`` and allow them to use the latest versions. Added a workflow to build wheels for macOS and Linux on Python 3.10+. This should make Kaiju compatible with Python 3.10+.
 
 * **1.4.0** Speedups for the MDP2 algorithm.  pathGenMDP now accepts a parameter nTries.  Minimum version of simplification increased'
